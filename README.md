@@ -2,6 +2,9 @@
 
 A cyber security apprentice in London, working in SecOps. I'm Security+ certified, and spend my time on application security, vulnerability management, and cloud security. I'm looking to grow into a mid-level SecOps role.
 
+My Projects: 
+
+
 <!--
 **AR11RTR/AR11RTR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
