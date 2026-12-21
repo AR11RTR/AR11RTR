@@ -2,7 +2,9 @@
 
 A cyber security apprentice in London, working in SecOps. I'm Security+ certified, and spend my time on application security, vulnerability management, and cloud security. I'm looking to grow into a mid-level SecOps role.
 
-My Projects: 
+## My Projects:
+[Phishing-investigation-lab](https://github.com/AR11RTR/Phishing-investigation-lab)  
+Investigated a spoofed Binance phishing email end to end as a tier 1 SOC analyst, covering header analysis, URL checks, and a final verdict
 
 
 <!--
